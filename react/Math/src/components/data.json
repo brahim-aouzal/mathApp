@@ -1,0 +1,76 @@
+[
+    {
+        "id": 1,
+        "title": "Introduction to Algebra",
+        "content": [
+            {
+                "id": 1,
+                "type": "paragraph",
+                "text": "Algebra is one of the broad parts of mathematics, together with number theory, geometry and analysis. In its most general form, algebra is the study of mathematical symbols and the rules for manipulating these symbols."
+            },
+            {
+                "id": 2,
+                "type": "image",
+                "src": "https://www.wikihow.com/images/6/64/Understand-Algebra-Step-20.jpg"
+            },
+            {
+                "id": 3,
+                "type": "paragraph",
+                "text": "Algebra is a branch of mathematics dealing with symbols and the rules for manipulating those symbols. In elementary algebra, those symbols (today written as Latin and Greek letters) represent quantities without fixed values, known as variables."
+            },
+            {
+                "id": 4,
+                "type": "image",
+                "src": "https://www.wikihow.com/images/6/64/Understand-Algebra-Step-20.jpg"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Algebraic Expressions",
+        "content": [
+            {
+                "id": 1,
+                "type": "paragraph",
+                "text": "An algebraic expression is a mathematical phrase that can contain numbers, variables, and operators. Algebraic expressions are used to represent situations in which values are unknown or can change."
+            },
+            {
+                "id": 2,
+                "type": "image",
+                "src": "https://www.wikihow.com/images/6/64/Understand-Algebra-Step-20.jpg"
+            },
+            {
+                "id": 3,
+                "type": "paragraph",
+                "text": "Algebraic expressions are used to represent situations in which values are unknown or can change. For example, the expression 3x + 2 represents a value that can change as the value of x changes."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Solving Equations",
+        "content": [
+            {
+                "id": 1,
+                "type": "paragraph",
+                "text": "An equation is a mathematical statement that asserts the equality of two expressions. In an equation, the expressions on the two sides of the equal sign are called the left-hand side and the right-hand side."
+            },
+            {
+                "id": 2,
+                "type": "paragraph",
+                "text": "To solve an equation, you need to find the value of the variable that makes the equation true. For example, to solve the equation 3x + 2 = 8, you need to find the value of x that makes the left-hand side of the equation equal to the right-hand side."
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Graphing Linear Equations",
+        "content": [
+            {
+                "id": 1,
+                "type": "paragraph",
+                "text": "A linear equation is an equation that represents a straight line on a graph. Linear equations can be written in the form y = mx + b, where m is the slope of the line and b is the y-intercept."
+            }
+        ]
+    }
+]
